@@ -1,0 +1,1 @@
+- Voor benamingen van branches gebruiken we de aanbevolen namen die verschijnen bij het aanmaken van een branch
